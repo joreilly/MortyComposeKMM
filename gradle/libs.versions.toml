@@ -13,7 +13,7 @@ androidxActivity = "1.13.0"
 androidxComposeBom = "2026.06.01"
 androidxPaging = "3.5.0"
 androidxNavigationCompose = "2.9.8"
-coil = "3.6.3"
+coil = "3.7.0"
 
 junit = "4.13.2"
 
